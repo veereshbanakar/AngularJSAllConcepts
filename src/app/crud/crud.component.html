@@ -1,0 +1,39 @@
+<div class="container">
+   <app-reusable-component [childproperty]="parentProperty"></app-reusable-component>
+        <table class="table table-success table-striped">
+            <thead>
+                <tr>
+                    <th class="col-1">Question Id</th>
+                    <th class="col-3">Question</th>
+                    <th class="col-2">option 1</th>
+                    <th class="col-2">option 2</th>
+                    <th class="col-2">option 3</th>
+                    <th class="col-2">option 4</th>
+                    <th class="col-1">update</th>
+                    <th class="col-1">view</th>
+                    <th class="col-1">delete</th>
+                </tr>
+            </thead>
+           <tbody>
+            <tr *ngFor="let Question of allquestions">
+                <td>{{Question.id}}</td>
+                <td>{{Question.questionTitle}}</td>
+                <td>{{Question.option1}}</td>
+                <td>{{Question.option2}}</td>
+                <td>{{Question.option3}}</td>
+                <td>{{Question.option4}}</td>
+                <td>
+                   <button class="btn btn btn-warning btn-sm m-1" (click)="onUpdate(Question.id)">update</button> 
+                </td>
+                <td>
+                   <button class="btn btn btn-secondary btn-sm m-1" (click)="onView(Question.id)">view</button> 
+                </td>
+                <td>
+                   <button class="btn btn btn-danger btn-sm m-1" (click)="onDelete(Question.id)">delete</button> 
+                </td>
+           </tr>
+           </tbody>
+           
+        </table>
+        <button class="btn btn-info m-2" (click)="addNewQuestion()">add new question</button>
+</div>

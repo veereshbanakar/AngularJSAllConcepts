@@ -1,0 +1,56 @@
+<div class="container text-center">
+    <h4 class="text-center">session storeage</h4>
+   <div class="row m-4">
+    <div class="col-3">
+        <button class="btn btn-info" (click)="setSession()">set session</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-info" (click)="getSession()">get session</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-info" (click)="removeSession()">remove session</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-info" (click)="clearSession()">clear session</button>
+    </div>
+   </div>
+  @if (sessionValue) {
+    <h4>session values is: {{sessionValue}}</h4>
+  }
+
+  <h4 class="text-center">local storeage</h4>
+   <div class="row m-4">
+    <div class="col-3">
+        <button class="btn btn-info" (click)="setLocalSession()">set local session</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-info" (click)="getLocalSession()">get local session</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-info" (click)="removeLocalSession()">remove local session</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-info" (click)="clearLocalSession()">clear local session</button>
+    </div>
+   </div>
+  @if (sessionLocal) {
+    <h4>session values is: {{sessionLocal}}</h4>
+  }
+
+  <h4 class="text-center">Cookie storeage</h4>
+   <div class="row m-4">
+    <div class="col-3">
+        <button class="btn btn-secondary" (click)="setCookie()">set cookie</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-secondary" (click)="getCookie()">get cookie</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-secondary" (click)="deleteCookie()">delete cookie</button>
+    </div>
+   </div>
+  @if (cookievalue) {
+    <h4>Cookie value: {{cookievalue}}</h4>
+  }
+
+</div>

@@ -1,0 +1,12 @@
+<div class="card m-4" style="width: 25rem; align-items: center;">
+  <app-reusable-component [childproperty]="parentProperty"></app-reusable-component>    <div class="card-body">
+      <h5 class="card-title">Question id:{{question.id}}</h5>
+       <h2 >question: {{question.questionTitle}}</h2>
+       <h4>option 1: {{question.option1}}</h4>
+       <h4>option 2: {{question.option2}}</h4>
+       <h4>option 3: {{question.option3}}</h4>
+       <h4>option 4: {{question.option4}}</h4>
+    </div>
+    <button class="btn btn-primary" (click)="onClose()">close</button>
+    <br>
+  </div>

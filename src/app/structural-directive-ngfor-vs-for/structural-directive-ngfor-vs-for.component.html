@@ -1,0 +1,41 @@
+<p>structural-directive-ngfor-vs-for works!</p>
+
+<div>
+     <div>
+        <h3>*ngFor vs ngfor</h3>
+     </div>
+
+</div>
+
+<div>
+    <div class="col-4">
+        <select class="p-2">
+           <option [value]="emp.empName" *ngFor="let emp of employees"> {{emp.empNub}} {{emp.empName}}</option>
+        </select>
+    </div>
+    
+    <div class="col-4">
+        <table >
+            <tr>
+                <th>emp name</th>
+                <th>emp email</th>
+                <th>emp dept</th>
+            </tr>
+            <tr *ngFor="let emp of employees">
+                <td>{{emp.empName}}</td>
+                <td>{{emp.empEmai}}</td>
+                <td>{{emp.empDept}}</td>
+            </tr>
+        </table>
+        
+    </div>
+    <div class="col-4">
+        <ol>
+            <li *ngFor="let com of company">
+                {{com}}
+            </li>
+        </ol>
+<button class="btn btn-primary">hello</button>
+    </div>
+
+</div>

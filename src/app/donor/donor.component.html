@@ -1,0 +1,26 @@
+<div class="container mt-4">
+    <h2>Upload Medical Certificate</h2>
+  
+    <form (ngSubmit)="onUpload()" #uploadForm="ngForm">
+      <div class="form-group">
+        <label for="file">Choose File</label>
+        <input
+          type="file"
+          class="form-control"
+          id="file"
+          (change)="onFileSelected($event)"
+          required
+        />
+      </div>
+  
+      <button type="submit" class="btn btn-primary mt-2" [disabled]="!selectedFile">
+        Upload
+      </button>
+    </form>
+  
+    <hr />
+  
+    <h2>Download Medical Certificate</h2>
+    <button class="btn btn-success" (click)="onDownload()">Download</button>
+  </div>
+  

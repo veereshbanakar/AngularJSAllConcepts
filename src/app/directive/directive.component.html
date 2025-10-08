@@ -1,0 +1,21 @@
+<p>directive works!</p>
+
+<div>
+
+    <input type="password" [(ngModel)]="pw">
+    <br><br>
+    <input type="password" [(ngModel)]="cpw">
+    <div  *ngIf="pw!=cpw">
+     <P style="color: red;"> Both password are not matching</P>  
+    </div>
+    
+
+    <div>
+         <div *ngIf="isshow">
+            <p>this is the section it should be show when click the show button</p>
+         </div>
+         <button (click)="show()"> show</button>
+         <button (click)="hide()"> hide</button>
+    </div>
+
+</div>

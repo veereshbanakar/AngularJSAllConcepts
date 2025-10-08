@@ -1,0 +1,25 @@
+<div class="container">
+    <h2>resource() and rxresource()</h2>
+    <table class="table table-success table-striped">
+        <thead>
+            <tr>
+                <th class="col-1"> id</th>
+                <th class="col-3">user name</th>
+                <th class="col-2"> email</th>
+                <th class="col-2">password  </th>
+              
+            </tr>
+        </thead>
+       <tbody>
+        <tr *ngFor="let Question of apidata.value() ">
+            <td>{{Question.user_id}}</td>
+            <td>{{Question.username}}</td>
+            <td>{{Question.email}}</td>
+            <td>{{Question.password}}</td>
+           
+            
+       </tr>
+       </tbody>
+       
+    </table>
+</div>

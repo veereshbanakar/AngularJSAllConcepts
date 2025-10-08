@@ -1,0 +1,27 @@
+<p>structural-directive-ng-switch-vs-switch works!</p>
+
+<div>
+    <div>
+       <h3>*ngSwitch vs switch</h3>
+    </div>
+
+</div>
+
+<div>
+    <div>
+        
+        <button class="btn btn-success m-4" (click)="set(1)">1st grade</button>
+        <button class="btn btn-primary m-4" (click)="set(2)">2nd grade</button>
+
+        <button class="btn btn-primary m-4" (click)="set(3)">3rd grade</button>
+
+    </div>
+      <div [ngSwitch]="grade">
+        <div *ngSwitchCase="1">congragulation on your grade 1</div>
+        <div *ngSwitchCase="2">congragulation on your grade 2 </div>
+
+        <div *ngSwitchCase="3">congragulation on your grade 3</div>
+        <div *ngSwitchDefault> no value</div>
+  
+       
+    </div>

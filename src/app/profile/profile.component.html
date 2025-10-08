@@ -1,0 +1,32 @@
+<div class="m-3">
+    <!-- sharing business login across the components  -->
+    <!-- @if(eligibility)
+    {
+        <p style="color:green;"> yes eligible for primium subscription</p>
+         
+    }
+    @else {
+        <p style="color: red;">not eligible for the primium subscription</p>
+    } -->
+
+    <!-- sharing business data across the components -->
+        <!-- <ul>
+            <li>id:{{dummydata.id}}</li>
+            <li>name:{{dummydata.name}}</li>
+
+            <li>email:{{dummydata.email}}</li>
+
+        </ul> -->
+
+        <!-- interraction with api  -->
+
+        <ul *ngFor="let data of apidata">
+            <li     >user id:{{data.userId}}</li>
+            <li     >id:{{data.id}}</li>
+            <li     >title:{{data.title}}</li>
+            
+
+        </ul>
+
+
+</div>
